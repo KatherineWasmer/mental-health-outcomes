@@ -7,5 +7,5 @@ Two years later, I expanded on this project by deploying it into production. Ins
 ### Directions 
 
 1. You can access my Streamlit app here. (DISCLAIMER: this ONLY works on a desktop computer. Do not attempt to run this on mobile devices or on a tablet).
-2. Wait for the page to load, and do not change tabs. It should take roughly 15 seconds to load.
+2. Wait for the page to load, and do not change tabs. It should take less than a minute to load.
 3. Input your own data and run the model! 
