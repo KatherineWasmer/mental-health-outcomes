@@ -50,6 +50,10 @@ https://www.kaggle.com/datasets/ajaypalsinghlo/world-happiness-report-2021?selec
          
 This project was created by Kate Wasmer and Humaira Nasir for our SI 618 class, 
 taught by Dr. Chris Teplovs. 
+
+**Disclaimer:** These results are simply predictions; do not use them to make a definitive conclusion. Please note that the prevalence levels 
+are also affected by the level of self-reported mental health issues in a population. Communities with greater stigma regarding 
+these conditions may underestimate their prevalence. 
 """)
 
 form = st.form(key='my_form')
@@ -62,7 +66,7 @@ happiness = form.number_input(
 )
 
 log_gdp = form.number_input(
-    "Input the country's log GDP per capita",
+    "Input the country's log GDP per capita, on a scale from 6.0 (lowest) to 12.0 (highest)",
     min_value=6.0,
     max_value=12.0,
     step=0.1
@@ -76,7 +80,7 @@ social_support = form.number_input(
 )
 
 life_expectancy = form.number_input(
-    "Input the country's life expectancy",
+    "Input the country's life expectancy in years",
     min_value=0.0,
     max_value=120.0,
     step=1.0
